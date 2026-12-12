@@ -1,0 +1,12 @@
+{
+ "hash": "0ae354bcae03a2091abf599a01509d5f91bc91cc261c10c3a795c8ceee69d273",
+ "offline_hash": "86aba781b1d09fc059e24ee2f3d903a9883a7d5951ec049a7efde694ebd9e5ee",
+ "lowbatt_hash": "b72cb0b58c257df179a7742debc030445c25c544f4dc08fa9e99213034d540e9",
+ "format": "spectra6-4bpp-800x480-v1",
+ "bytes": 192000,
+ "data_time": "2026-12-12T14:15:00+00:00",
+ "elevation_ft": 1062.4,
+ "stale": false,
+ "rendered_at": "2026-12-12T14:55:55+00:00",
+ "warnings": []
+}
